@@ -41,7 +41,6 @@ Some resources to help Developer Relations do their job
 - [KDnuggets](https://www.kdnuggets.com/meetings/index.html): Data Science, Machine Learning, AI & Analytics
 - [SeeCFP](https://seecfp.com)
 - [Tech Daily CFP](http://techdailycfp.com)
-- [PaperCall](https://www.papercall.io/events)
 
 ## Communities
 
