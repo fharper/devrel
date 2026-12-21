@@ -47,7 +47,7 @@ Some resources to help Developer Relations do their job
 ## Cloud
 
 - [CNCF](https://slack.cncf.io): Cloud Native Computing Foundation Slack community
-- [Continuous Delivery Foundation](https://cdeliveryfdn.slack.com/join/shared_invite/zt-nwc0jjd0-G65oEpv5ynFfPD5oOX5Ogg#/shared-invite/email)
+- [Continuous Delivery Foundation](https://join.slack.com/t/cdeliveryfdn/shared_invite/zt-44c6rpi1z-dFDPNRchD37ehiyB6QcdnQ)
 
 ### Conferences Related
 
