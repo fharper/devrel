@@ -28,7 +28,7 @@ For now the repository is quite empty, but we will slowly define our processes, 
 
 ## Introduce yourself to our community
 
-Everyone in our team should introduce themselves to our community, even if your role is less front facing. It's a way to let our community know that we care about them, and that we are there to serve them. Let's be honest, it's also a way to get more content on our blog. Here is [Fred's](https://mindee.com/blog/fred) as an example.
+Everyone in our team should introduce themselves to our community, even if your role is less front facing. It's a way to let our community know that we care about them, and that we are there to serve them. Let's be honest, it's also a way to get more content on our blog.
 
 Once it's published, share it in our [Slack community](https://join.slack.com/t/mindee-community/shared_invite/zt-uzgmljfl-MotFVfH~IdEZxjp~0zldww) with a one or two sentences about what you'll be doing here.
 
