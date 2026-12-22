@@ -72,7 +72,7 @@ Some resources to help Developer Relations do their job
 
 #### Misc
 
-- [HashiCorp Atlantis](https://join.slack.com/t/atlantis-community/shared_invite/zt-1nt7yx7uq-AnVRc_JItF1CDwZtfqv_OA)
+- [HashiCorp Atlantis](https://slack.cncf.io): the `#atlantis` channel on the CNCF Slack
 
 ### Product Managers
 
