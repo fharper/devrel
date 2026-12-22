@@ -177,7 +177,6 @@ Here is a non-exhaustive list of closed sources product or company not known for
 - [PlanetScale](https://github.com/planetscale/docs)
 - [Platform.sh](https://github.com/platformsh/platformsh-docs)
 - [PlatformOS](https://github.com/mdyd-dev/platformos-documentation)
-- [Postman](https://github.com/postmanlabs/postman-docs/)
 - Sitecore [OrderCloud](https://github.com/ordercloud-api/oc-documentation)
 - Twilio [Segment](https://github.com/segmentio/segment-docs)
 - Vonage [Nexmo](https://github.com/Nexmo/nexmo-developer)
