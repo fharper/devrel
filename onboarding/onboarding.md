@@ -7,7 +7,6 @@ The Developer Relations team (aka devrel) is a fine mix of different roles that 
 Before you start your first day, @fharper should have created all the accounts and give you all the access you need to do your job. You may have a lot of emails from day 1, but don't panic if you don't know all the tools we are using, we'll take time together to go through those. Here is a list of devrel specific access or accounts you should have:
 
 - [GitHub](https://github.com/mindee) within the [devrel team](https://github.com/orgs/mindee/teams/devrel);
-- [Orbit](https://app.orbit.love/) account;
 - [Readme.io](https://readme.com/) account;
 - [WordPress](https://mindee.com/blog) account.
 
