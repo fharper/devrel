@@ -11,7 +11,6 @@ Some resources to help on different levels
 - [Fonts](#fonts)
 - [Licenses](#licenses)
 - [Music](#music)
-- [People Management](#people-management)
 - [Pictures & Images](#pictures--images)
 - [Social Media](#social-media)
 - [Status Pages](#status-pages)
@@ -84,10 +83,6 @@ Some resources to help on different levels
 ## Music
 
 - [mobygratis](https://mobygratis.com): free instrumental music
-
-## People Management
-
-- [Awesome List of resources on leading people and being a manager](https://github.com/LappleApple/awesome-leading-and-managing)
 
 ## Pictures & Images
 
