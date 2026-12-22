@@ -68,7 +68,7 @@ Some resources to help Developer Relations do their job
 
 - [Learnk8s](https://learnk8s.io/slack): Learnk8s community on Slack, learn and discuss all things Kubernetes with over a 1000 members.
 - [Kubernetes](https://slack.k8s.io/): the official Kubernetes community
-- [DoK Community](https://dokcommunity.slack.com/join/shared_invite/zt-10v7uncvp-jNFwulsVWvUO0SKMDTjwAw#/shared-invite/email): an Open Community for Data on Kubernetes
+- [DoK Community](https://join.slack.com/t/dokcommunity/shared_invite/zt-4djtj1cwk-Z3iYonK9dFRN28QVpgQPqA): an Open Community for Data on Kubernetes
 
 #### Misc
 
