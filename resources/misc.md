@@ -4,7 +4,6 @@ Some resources to help on different levels
 
 - [Accessibility](#accessibility)
 - [Audio & Video](#audio--video)
-- [Browser Extensions](#browser-extensions)
 - [Datasets](#datasets)
 - [Documentation](#documentation)
 - [Emojis](#emojis)
@@ -29,12 +28,6 @@ Some resources to help on different levels
 ## Audio & Video
 
 - [Check your microphone setup](https://podcast.adobe.com/miccheck) (free, but need Adobe account)
-
-## Browser Extensions
-
-### Chrome & Brave
-
-- [Page Sizer](https://workspace.google.com/marketplace/app/page_sizer/595382898724): easily set custom page sizes in Google Docs
 
 ## Career Ladders Examples
 
