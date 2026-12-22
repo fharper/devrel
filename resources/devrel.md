@@ -12,7 +12,6 @@ Some resources to help Developer Relations do their job
 - [Gift Cards](#gift-cards)
 - [GitHub Tools](#github-tools)
 - [Google Apps Tools](#google-apps-tools)
-- [Learning](#learning)
 - [Mascots](#mascots)
 - [npm Tools](#npm-tools)
 - [Open Source Documentation](#open-source-documentation)
@@ -130,10 +129,6 @@ Sometimes, for whatever reason, to thank folks you want to send them some gift c
 ## Google Apps Tools
 
 - [Form Notifications](https://workspace.google.com/u/2/marketplace/app/form_notifications/573009629797): create and configure email notifications for response thresholds and Form respondents.
-
-## Learning
-
-- [Slack vs Discord vs Discourse: The best tool for your community](https://orbit.love/blog/slack-vs-discord-vs-discourse)
 
 ## Mascots
 
