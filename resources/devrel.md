@@ -178,7 +178,6 @@ Here is a non-exhaustive list of closed sources product or company not known for
 - [Platform.sh](https://github.com/platformsh/platformsh-docs)
 - [PlatformOS](https://github.com/mdyd-dev/platformos-documentation)
 - Sitecore [OrderCloud](https://github.com/ordercloud-api/oc-documentation)
-- Vonage [Nexmo](https://github.com/Nexmo/nexmo-developer)
 
 There are also lot [Open Source projects](https://github.com/saintmalik/awesome-oss-docs) having their documentation open.
 
