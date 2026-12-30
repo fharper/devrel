@@ -1,12 +1,15 @@
 ---
 name: Check Commit Messages
-on: push
+on:
+  push:
+  pull_request:
 
 permissions:
   contents: read
 
 jobs:
   commitlint:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
     runs-on: ubuntu-latest
 
     steps:
@@ -15,13 +18,48 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Download .commitlintrc.js
-        uses: suisei-cn/actions-download-file@v1.6.1
-        with:
-          url: "https://raw.githubusercontent.com/fharper/gh-configs/main/.commitlintrc.js"
+      - name: Download .commitlintrc.mjs
+        run: curl -fsSL -o .commitlintrc.mjs https://raw.githubusercontent.com/fharper/gh-configs/main/.commitlintrc.mjs
 
-      - name: Lint the commits
-        uses: wagoid/commitlint-github-action@v5.4.3
+      - name: Setup Node.js
+        uses: actions/setup-node@v7.2.0
         with:
-          configFile: .commitlintrc.js
-          failOnWarnings: true
+          node-version-file: .tools/.tool-versions
+          cache: npm
+          cache-dependency-path: .tools/commitlint/package-lock.json
+
+      - name: Install commitlint
+        run: npm ci --prefix .tools/commitlint
+
+      # Lint only the commits this event adds:
+      # - pull request: the commits of the pull request
+      # - push: the commits pushed since the previous push
+      # - force push: the commits the branch adds to the default branch
+      # - first push of a new branch: the commits listed in that push
+      - name: Lint the commits
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          # --strict fails on warnings too, --verbose also shows the commits that pass
+          lint() { .tools/commitlint/node_modules/.bin/commitlint --config .commitlintrc.mjs --strict --verbose "$@"; }
+
+          if [ "$EVENT" = "pull_request" ]; then
+            lint --from "$BASE" --to "$HEAD"
+          elif git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            lint --from "$BEFORE" --to "$GITHUB_SHA"
+          elif [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            # A force push (like a Dependabot rebase) removed BEFORE from the history
+            lint --from "$(git merge-base "origin/$DEFAULT_BRANCH" "$GITHUB_SHA")" --to "$GITHUB_SHA"
+          else
+            # A new branch has no previous push (BEFORE is all zeros), so lint each
+            # commit listed in the push event, and fail if any of them fails
+            status=0
+            for sha in $(jq -r '.commits[].id' "$GITHUB_EVENT_PATH"); do
+              git log -1 --format=%B "$sha" | lint || status=1
+            done
+            exit $status
+          fi
